@@ -2,7 +2,9 @@
 
 There is an example of how to create a command:
 
-`Command command = new Command(name, new CommandExecutor() {
+`
+
+Command command = new Command(name, new CommandExecutor() {
 			
 	public void run(CommandInfo info) {
 		Player player = info.getExecutor();
@@ -10,4 +12,6 @@ There is an example of how to create a command:
 	}
 });
 		
-CommandRegister.register(command);`
+CommandRegister.register(command);
+
+`
